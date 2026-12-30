@@ -4,7 +4,7 @@
 
 Mount your [PocketBook Cloud](https://cloud.pocketbook.com/) library as a folder on Linux.
 
-> **Unofficial project**, not affiliated with PocketBook. It uses an undocumented API that may change without notice. So far it has only been tested against a simulated cloud: start in read-only mode.
+> **Unofficial project**, not affiliated with PocketBook. It uses an undocumented API that may change without notice.
 
 ## Features
 
@@ -100,7 +100,7 @@ Endpoints taken from the community client [openclaw-pocketbookcloud](https://git
 
 Monta la tua libreria [PocketBook Cloud](https://cloud.pocketbook.com/) come una cartella su Linux.
 
-> **Progetto non ufficiale**, non affiliato a PocketBook. Usa un'API non documentata che può cambiare senza preavviso. Provato finora solo con un cloud simulato: inizia in sola lettura.
+> **Progetto non ufficiale**, non affiliato a PocketBook. Usa un'API non documentata che può cambiare senza preavviso.
 
 ## Funzionalità
 
